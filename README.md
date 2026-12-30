@@ -1,4 +1,4 @@
-# ShineSharq — Portfolio Website
+# ShaheenSharq — Portfolio Website
 
 A fictional corporate website concept built with HTML5, CSS3, Bootstrap 5 and vanilla JavaScript.
 
@@ -28,10 +28,10 @@ You can also open `index.html` directly in a browser, but a local server is reco
 An internet connection is required for CDN assets and Google Fonts.
 
 ## Contact form note
-The form validates fields in the browser and opens the visitor's default email application using a `mailto:` link. It does **not** send or store messages on a server. Before using this as a real business website, replace `hello@shinesharq.example` with a real address and connect a form service or backend endpoint.
+The form validates fields in the browser and opens the visitor's default email application using a `mailto:` link. It does **not** send or store messages on a server. Before using this as a real business website, replace `hello@ShaheenSharq.example` with a real address and connect a form service or backend endpoint.
 
 ## Portfolio honesty
-ShineSharq and all projects shown are fictional demonstration concepts. Do not present them as commissioned client work. Replace the fictional contact details and content before any real commercial use.
+ShaheenSharq and all projects shown are fictional demonstration concepts. Do not present them as commissioned client work. Replace the fictional contact details and content before any real commercial use.
 
 ## Deployment
 This is a static website and can be deployed using GitHub Pages, Netlify or Vercel. Upload the contents of this folder, keeping the same file structure.

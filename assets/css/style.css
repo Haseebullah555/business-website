@@ -1357,7 +1357,7 @@ html[data-theme="dark"] .form-control:focus, html[data-theme="dark"] .form-selec
 html[data-theme="dark"] .text-gradient { background-image:linear-gradient(100deg,#b3dfb9,var(--linen) 55%,#e0e68b); }
 html[data-theme="dark"] :is(.browser-card,.floating-card,.dashboard-art,.about-visual,.project-art,.portfolio-art) { color:#29332e; }
 
-/* ShineSharq design system: warm editorial surfaces and purposeful motion. */
+/* ShaheenSharq design system: warm editorial surfaces and purposeful motion. */
 :root {
   --surface: #fffefb;
   --surface-soft: #f2e9dc;

@@ -6,7 +6,7 @@ if (header) {
   header.innerHTML = `
   <nav class="navbar navbar-expand-lg site-navbar sticky-top">
     <div class="container">
-      <a class="navbar-brand brand-mark" href="index.html" aria-label="ShineSharq home">S<span>✳</span><small>SHINESHARQ</small></a>
+      <a class="navbar-brand brand-mark" href="index.html" aria-label="ShaheenSharq home">S<span>✳</span><small>ShaheenSharq</small></a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
       <div class="collapse navbar-collapse" id="mainNav">
         <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
@@ -42,11 +42,11 @@ if (themeToggle) themeToggle.addEventListener('click', () => {
 if (footer) {
   footer.innerHTML = `
   <footer class="site-footer"><div class="container"><div class="footer-main row g-4">
-    <div class="col-lg-5"><a class="footer-brand" href="index.html">S<span>✳</span> SHINESHARQ</a><p class="footer-copy mt-3">Thoughtful digital experiences.<br>Practical technology. Meaningful progress.</p></div>
+    <div class="col-lg-5"><a class="footer-brand" href="index.html">S<span>✳</span> ShaheenSharq</a><p class="footer-copy mt-3">Thoughtful digital experiences.<br>Practical technology. Meaningful progress.</p></div>
     <div class="col-6 col-lg-2"><h6>EXPLORE</h6><a href="about.html">About</a><a href="services.html">Services</a><a href="portfolio.html">Portfolio</a></div>
-    <div class="col-6 col-lg-2"><h6>LET'S CONNECT</h6><a href="contact.html">Contact</a><a href="mailto:hello@shinesharq.example">Email us</a></div>
+    <div class="col-6 col-lg-2"><h6>LET'S CONNECT</h6><a href="contact.html">Contact</a><a href="mailto:hello@ShaheenSharq.example">Email us</a></div>
     <div class="col-lg-3"><h6>HAVE A PROJECT?</h6><p class="footer-copy">Let's make something useful together.</p><a class="footer-link" href="contact.html">Start a conversation <i class="bi bi-arrow-up-right"></i></a></div>
-  </div><div class="footer-bottom"><span>© <span id="year"></span> ShineSharq. Portfolio demonstration project.</span><span>Designed with purpose. Built with care.</span></div></div></footer>`;
+  </div><div class="footer-bottom"><span>© <span id="year"></span> ShaheenSharq. Portfolio demonstration project.</span><span>Designed with purpose. Built with care.</span></div></div></footer>`;
 }
 const year = document.getElementById("year");
 if (year) year.textContent = new Date().getFullYear();
@@ -124,7 +124,7 @@ if (contactForm) {
     feedback.textContent =
       "Your email application should open with the message prepared. Please review and send it there.";
     feedback.classList.add("show");
-    window.location.href = `mailto:hello@shinesharq.example?subject=${encodeURIComponent("New project enquiry: " + subject)}&body=${body}`;
+    window.location.href = `mailto:hello@ShaheenSharq.example?subject=${encodeURIComponent("New project enquiry: " + subject)}&body=${body}`;
   });
 }
 
